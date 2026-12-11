@@ -41,6 +41,22 @@ function getProductById(productId) {
   });
 }
 
+/**
+ * Mendapatkan path gambar sesuai varian warna yang dipilih
+ */
+function getProductColorImage(product, colorName) {
+  if (!product) return '';
+  if (product.colors && product.colors.length) {
+    const matched = product.colors.find(function (c) {
+      return c.name === colorName;
+    });
+    if (matched && matched.image) {
+      return matched.image;
+    }
+  }
+  return product.image;
+}
+
 /* --------------------------------------------------------------------------
    MANAJEMEN KERANJANG BELANJA (CART)
    -------------------------------------------------------------------------- */
@@ -83,7 +99,7 @@ function addToCart(productId, colorName, qty) {
       name: product.name,
       category: product.category,
       price: product.price,
-      image: product.image,
+      image: getProductColorImage(product, selectedColor),
       color: selectedColor,
       qty: Math.min(quantity, product.stock),
       maxStock: product.stock

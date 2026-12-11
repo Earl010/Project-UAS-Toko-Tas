@@ -31,9 +31,9 @@ const BAG_PRODUCTS = [
     dimensions: '38 x 28 x 13 cm',
     weight: '680 gram',
     colors: [
-      { name: 'Cognac Tan', hex: '#A45D3A' },
-      { name: 'Espresso', hex: '#3B281E' },
-      { name: 'Sand Cream', hex: '#D8C7B2' }
+      { name: 'Cognac Tan', hex: '#A45D3A', image: 'assets/images/tas-tote-cognac.jpg' },
+      { name: 'Espresso', hex: '#3B281E', image: 'assets/images/variants/bag-001-espresso.jpg' },
+      { name: 'Sand Cream', hex: '#D8C7B2', image: 'assets/images/variants/bag-001-sand-cream.jpg' }
     ],
     description:
       'Tote bag berstruktur kokoh dengan aksen hardware emas brushed. Muat laptop hingga 14 inci, buku catatan, serta pouch kosmetik dengan kompartemen resleting aman.'
@@ -54,8 +54,8 @@ const BAG_PRODUCTS = [
     dimensions: '44 x 30 x 15 cm',
     weight: '890 gram',
     colors: [
-      { name: 'Dark Espresso', hex: '#3A2B24' },
-      { name: 'Charcoal Black', hex: '#232323' }
+      { name: 'Dark Espresso', hex: '#3A2B24', image: 'assets/images/tas-ransel-urban.jpg' },
+      { name: 'Charcoal Black', hex: '#232323', image: 'assets/images/variants/bag-002-charcoal.jpg' }
     ],
     description:
       'Ransel minimalis modern untuk pekerja kreatif dan mahasiswa. Dilengkapi slot laptop empuk hingga 15,6 inci, resleting kuningan tahan lama, dan bantalan punggung ergonomis.'
@@ -76,9 +76,9 @@ const BAG_PRODUCTS = [
     dimensions: '23 x 17 x 8 cm',
     weight: '420 gram',
     colors: [
-      { name: 'Cream Beige', hex: '#E8DFD1' },
-      { name: 'Warm Taupe', hex: '#A89483' },
-      { name: 'Midnight Black', hex: '#1F1E1E' }
+      { name: 'Cream Beige', hex: '#E8DFD1', image: 'assets/images/tas-selempang-cream.jpg' },
+      { name: 'Warm Taupe', hex: '#A89483', image: 'assets/images/variants/bag-003-taupe.jpg' },
+      { name: 'Midnight Black', hex: '#1F1E1E', image: 'assets/images/variants/bag-003-black.jpg' }
     ],
     description:
       'Tas selempang chic bertekstur lembut dengan pengait logam emas minimalis dan tali bahu yang dapat diatur panjangnya. Cocok untuk hangout maupun semi-formal.'
@@ -99,8 +99,8 @@ const BAG_PRODUCTS = [
     dimensions: '40 x 29 x 10 cm',
     weight: '950 gram',
     colors: [
-      { name: 'Charcoal Black', hex: '#242426' },
-      { name: 'Deep Brown', hex: '#4B3224' }
+      { name: 'Charcoal Black', hex: '#242426', image: 'assets/images/tas-kerja-briefcase.jpg' },
+      { name: 'Deep Brown', hex: '#4B3224', image: 'assets/images/variants/bag-004-deep-brown.jpg' }
     ],
     description:
       'Tas kerja profesional dengan tampilan tegas dan elegan. Dilengkapi strap selempang lepas-pasang, slot laptop 15 inci berlapis beludru, serta organizer dokumen dan kartu.'
@@ -121,8 +121,8 @@ const BAG_PRODUCTS = [
     dimensions: '22 x 12 x 5 cm',
     weight: '310 gram',
     colors: [
-      { name: 'Champagne Gold', hex: '#D9BF93' },
-      { name: 'Pearl Ivory', hex: '#F1ECE1' }
+      { name: 'Champagne Gold', hex: '#D9BF93', image: 'assets/images/tas-clutch-gold.jpg' },
+      { name: 'Pearl Ivory', hex: '#F1ECE1', image: 'assets/images/variants/bag-005-pearl-ivory.jpg' }
     ],
     description:
       'Clutch pesta berbahan satin berkilau lembut dengan bingkai emas elegan dan rantai tipis lepas-pasang. Menyempurnakan penampilan formal di acara resepsi dan gala.'
@@ -143,8 +143,8 @@ const BAG_PRODUCTS = [
     dimensions: '48 x 31 x 16 cm',
     weight: '920 gram',
     colors: [
-      { name: 'Olive Sage', hex: '#687059' },
-      { name: 'Khaki Sand', hex: '#B5A48B' }
+      { name: 'Olive Sage', hex: '#687059', image: 'assets/images/tas-ransel-canvas.jpg' },
+      { name: 'Khaki Sand', hex: '#B5A48B', image: 'assets/images/variants/bag-006-khaki-sand.jpg' }
     ],
     description:
       'Ransel roll-top berkapasitas fleksibel dengan bahan kanvas tahan percikan air dan aksen sabuk kulit tan. Ideal untuk perjalanan akhir pekan maupun aktivitas luar ruang.'
@@ -165,8 +165,8 @@ const BAG_PRODUCTS = [
     dimensions: '33 x 25 x 11 cm',
     weight: '760 gram',
     colors: [
-      { name: 'Saddle Brown', hex: '#8A4F2B' },
-      { name: 'Walnut', hex: '#5C3A21' }
+      { name: 'Saddle Brown', hex: '#8A4F2B', image: 'assets/images/tas-selempang-messenger.jpg' },
+      { name: 'Walnut', hex: '#5C3A21', image: 'assets/images/variants/bag-007-walnut.jpg' }
     ],
     description:
       'Tas messenger unisex bergaya klasik dengan dua kantong depan fungsional dan gesper kuningan antik. Muat tablet 11 inci, kamera mirrorless, hingga perlengkapan harian.'
@@ -187,8 +187,8 @@ const BAG_PRODUCTS = [
     dimensions: '36 x 31 x 14 cm',
     weight: '520 gram',
     colors: [
-      { name: 'Ivory Espresso', hex: '#EFECE6' },
-      { name: 'Oatmeal', hex: '#DCD2C2' }
+      { name: 'Ivory Espresso', hex: '#EFECE6', image: 'assets/images/tas-tote-kanvas.jpg' },
+      { name: 'Oatmeal', hex: '#DCD2C2', image: 'assets/images/variants/bag-008-oatmeal.jpg' }
     ],
     description:
       'Tote bag harian berbahan kanvas katun tebal dengan gagang kulit cokelat tua dan kantong depan cepat-akses. Ringan, modis, dan mudah dipadukan dengan gaya kasual.'
@@ -209,9 +209,9 @@ const BAG_PRODUCTS = [
     dimensions: '43 x 29 x 14 cm',
     weight: '850 gram',
     colors: [
-      { name: 'Slate Navy', hex: '#2A3A54' },
-      { name: 'Midnight Black', hex: '#1E2229' },
-      { name: 'Steel Grey', hex: '#5E6875' }
+      { name: 'Slate Navy', hex: '#2A3A54', image: 'assets/images/tas-ransel-navy.jpg' },
+      { name: 'Midnight Black', hex: '#1E2229', image: 'assets/images/variants/bag-009-black.jpg' },
+      { name: 'Steel Grey', hex: '#5E6875', image: 'assets/images/variants/bag-009-steel-grey.jpg' }
     ],
     description:
       'Ransel komuter berwarna navy elegan dengan siluet ramping anti-percikan air. Dilengkapi kompartemen laptop 15 inci, saku depan cepat-akses, dan bantalan bahu breathable.'
@@ -232,9 +232,9 @@ const BAG_PRODUCTS = [
     dimensions: '37 x 27 x 13 cm',
     weight: '670 gram',
     colors: [
-      { name: 'Deep Burgundy', hex: '#70222E' },
-      { name: 'Wine Berry', hex: '#551B27' },
-      { name: 'Warm Cocoa', hex: '#4F352B' }
+      { name: 'Deep Burgundy', hex: '#70222E', image: 'assets/images/tas-tote-burgundy.jpg' },
+      { name: 'Wine Berry', hex: '#551B27', image: 'assets/images/variants/bag-010-wine-berry.jpg' },
+      { name: 'Warm Cocoa', hex: '#4F352B', image: 'assets/images/variants/bag-010-warm-cocoa.jpg' }
     ],
     description:
       'Tote bag berstruktur warna burgundy mewah yang memberi aksen tegas pada gaya kantor maupun acara semi-formal. Muat laptop 14 inci dengan saku resleting bagian dalam.'
@@ -255,8 +255,8 @@ const BAG_PRODUCTS = [
     dimensions: '38 x 28 x 14 cm',
     weight: '690 gram',
     colors: [
-      { name: 'Obsidian Black', hex: '#232325' },
-      { name: 'Charcoal', hex: '#3C3D42' }
+      { name: 'Obsidian Black', hex: '#232325', image: 'assets/images/tas-tote-obsidian.jpg' },
+      { name: 'Charcoal', hex: '#3C3D42', image: 'assets/images/variants/bag-011-charcoal.jpg' }
     ],
     description:
       'Tote bag hitam klasik bertekstur matte lembut dengan kapasitas lega untuk dokumen A4, tablet, dan perlengkapan harian. Mudah dipadukan dengan segala busana.'
@@ -277,9 +277,9 @@ const BAG_PRODUCTS = [
     dimensions: '32 x 24 x 10 cm',
     weight: '740 gram',
     colors: [
-      { name: 'Matte Charcoal', hex: '#36383E' },
-      { name: 'Graphite', hex: '#4C5058' },
-      { name: 'Espresso', hex: '#3D2E27' }
+      { name: 'Matte Charcoal', hex: '#36383E', image: 'assets/images/tas-selempang-charcoal.jpg' },
+      { name: 'Graphite', hex: '#4C5058', image: 'assets/images/variants/bag-012-graphite.jpg' },
+      { name: 'Espresso', hex: '#3D2E27', image: 'assets/images/variants/bag-012-espresso.jpg' }
     ],
     description:
       'Tas selempang messenger bernuansa charcoal modern dengan dua kantong depan bergesper ganda dan tali webbing kokoh. Ideal untuk kuliah, fotografi, hingga perjalanan kota.'
@@ -300,8 +300,8 @@ const BAG_PRODUCTS = [
     dimensions: '40 x 29 x 10 cm',
     weight: '940 gram',
     colors: [
-      { name: 'Cognac Saddle', hex: '#92522E' },
-      { name: 'Mahogany', hex: '#5C311E' }
+      { name: 'Cognac Saddle', hex: '#92522E', image: 'assets/images/tas-kerja-cognac.jpg' },
+      { name: 'Mahogany', hex: '#5C311E', image: 'assets/images/variants/bag-013-mahogany.jpg' }
     ],
     description:
       'Tas kerja kulit cognac hangat dengan resleting logam presisi, pegangan empuk, dan tali bahu lepas-pasang. Menjaga laptop 15 inci dan berkas presentasi tetap rapi.'
@@ -322,8 +322,8 @@ const BAG_PRODUCTS = [
     dimensions: '36 x 26 x 11 cm',
     weight: '820 gram',
     colors: [
-      { name: 'Deep Espresso', hex: '#4A3024' },
-      { name: 'Dark Walnut', hex: '#3B261C' }
+      { name: 'Deep Espresso', hex: '#4A3024', image: 'assets/images/tas-kerja-satchel.jpg' },
+      { name: 'Dark Walnut', hex: '#3B261C', image: 'assets/images/variants/bag-014-dark-walnut.jpg' }
     ],
     description:
       'Satchel kerja berkarakter eksekutif dengan penutup flap gesper klasik dan lapisan dalam suede lembut. Muat laptop 14 inci, charger, dan buku catatan kerja.'
@@ -344,8 +344,8 @@ const BAG_PRODUCTS = [
     dimensions: '22 x 12 x 5 cm',
     weight: '315 gram',
     colors: [
-      { name: 'Dusty Rose', hex: '#C8838F' },
-      { name: 'Blush Pearl', hex: '#DFB4BC' }
+      { name: 'Dusty Rose', hex: '#C8838F', image: 'assets/images/tas-clutch-rose.jpg' },
+      { name: 'Blush Pearl', hex: '#DFB4BC', image: 'assets/images/variants/bag-015-blush-pearl.jpg' }
     ],
     description:
       'Clutch pesta berbahan duchess satin warna dusty rose dengan bingkai logam rose-gold dan rantai halus lepas-pasang. Memberi sentuhan feminin elegan di acara spesial.'
@@ -366,8 +366,8 @@ const BAG_PRODUCTS = [
     dimensions: '22 x 12 x 5 cm',
     weight: '310 gram',
     colors: [
-      { name: 'Silver Mist', hex: '#7A8694' },
-      { name: 'Slate Pearl', hex: '#596470' }
+      { name: 'Silver Mist', hex: '#7A8694', image: 'assets/images/tas-clutch-silver.jpg' },
+      { name: 'Slate Pearl', hex: '#596470', image: 'assets/images/variants/bag-016-slate-pearl.jpg' }
     ],
     description:
       'Clutch satin bernuansa silver mist modern dengan pengunci geometris gunmetal yang berkilau lembut. Sempurna untuk gala dinner, wisuda, maupun pesta malam.'

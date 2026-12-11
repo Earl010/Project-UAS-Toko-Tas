@@ -42,12 +42,19 @@ function createProductCardHTML(product) {
   const liked = isWishlisted(product.id);
   const badgeClass = product.badge === 'Promo' ? 'product-badge promo' : 'product-badge';
 
-  // Looping untuk menampilkan indikator titik warna
+  // Looping untuk menampilkan tombol titik warna interaktif
   let colorDotsHTML = '';
   for (let i = 0; i < product.colors.length; i++) {
+    const c = product.colors[i];
+    const colorImg = c.image || product.image;
     colorDotsHTML +=
-      '<span class="color-dot" title="' + product.colors[i].name +
-      '" style="background-color:' + product.colors[i].hex + '"></span>';
+      '<button type="button" class="color-dot' + (i === 0 ? ' active' : '') +
+      '" title="Lihat warna ' + c.name +
+      '" aria-label="Pilih warna ' + c.name +
+      '" data-action="select-color" data-id="' + product.id +
+      '" data-color="' + c.name +
+      '" data-image="' + colorImg +
+      '" style="background-color:' + c.hex + '"></button>';
   }
 
   const oldPriceHTML = product.oldPrice
@@ -55,7 +62,7 @@ function createProductCardHTML(product) {
     : '';
 
   return (
-    '<article class="product-card" data-id="' + product.id + '">' +
+    '<article class="product-card" data-id="' + product.id + '" data-selected-color="' + product.colors[0].name + '">' +
       '<div class="product-thumb" data-action="detail" data-id="' + product.id + '">' +
         '<img src="' + product.image + '" alt="' + product.name + '" loading="lazy">' +
         (product.badge ? '<span class="' + badgeClass + '">' + product.badge + '</span>' : '') +
@@ -91,19 +98,55 @@ let activeModalProduct = null;
 let selectedModalColor = '';
 let modalQty = 1;
 
-function openProductModal(productId) {
+function setImageWithFade(imgEl, nextSrc, nextAlt) {
+  if (!imgEl || !nextSrc) return;
+  if (imgEl.getAttribute('src') === nextSrc) {
+    if (nextAlt) imgEl.alt = nextAlt;
+    return;
+  }
+  imgEl.style.opacity = '0.35';
+  const loader = new Image();
+  loader.onload = function () {
+    imgEl.src = nextSrc;
+    if (nextAlt) imgEl.alt = nextAlt;
+    imgEl.style.opacity = '1';
+  };
+  loader.onerror = function () {
+    imgEl.src = nextSrc;
+    if (nextAlt) imgEl.alt = nextAlt;
+    imgEl.style.opacity = '1';
+  };
+  loader.src = nextSrc;
+}
+
+function openProductModal(productId, initialColor) {
   const product = getProductById(productId);
   if (!product) return;
 
   activeModalProduct = product;
-  selectedModalColor = product.colors[0].name;
+  const matchedInitial = product.colors.find(function (c) {
+    return c.name === initialColor;
+  });
+  const activeColorObj = matchedInitial || product.colors[0];
+  selectedModalColor = activeColorObj.name;
   modalQty = 1;
 
   const modal = document.getElementById('productModal');
   if (!modal) return;
 
-  document.getElementById('modalImg').src = product.image;
-  document.getElementById('modalImg').alt = product.name;
+  const modalImg = document.getElementById('modalImg');
+  modalImg.style.opacity = '1';
+  modalImg.src = activeColorObj.image || product.image;
+  modalImg.alt = product.name + ' - ' + activeColorObj.name;
+
+  // Preload gambar seluruh varian warna agar perpindahan terasa instan
+  product.colors.forEach(function (c) {
+    if (c.image) {
+      const preload = new Image();
+      preload.src = c.image;
+    }
+  });
+
   document.getElementById('modalCategory').textContent = product.category;
   document.getElementById('modalTitle').textContent = product.name;
   document.getElementById('modalRating').textContent =
@@ -119,20 +162,25 @@ function openProductModal(productId) {
   document.getElementById('modalStock').textContent = product.stock + ' unit tersedia';
   document.getElementById('modalQtyVal').textContent = modalQty;
 
-  // Render tombol pilihan warna
+  // Render tombol pilihan warna yang juga mengganti gambar produk
   const variantBox = document.getElementById('modalVariants');
   variantBox.innerHTML = '';
-  product.colors.forEach(function (color, index) {
+  product.colors.forEach(function (color) {
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.className = 'variant-pill' + (index === 0 ? ' selected' : '');
-    btn.textContent = color.name;
+    btn.className = 'variant-pill' + (color.name === selectedModalColor ? ' selected' : '');
+    btn.innerHTML =
+      '<span class="variant-swatch" style="background-color:' + color.hex + '"></span>' +
+      '<span>' + color.name + '</span>';
     btn.addEventListener('click', function () {
       selectedModalColor = color.name;
       variantBox.querySelectorAll('.variant-pill').forEach(function (el) {
         el.classList.remove('selected');
       });
       btn.classList.add('selected');
+
+      const nextImg = color.image || product.image;
+      setImageWithFade(modalImg, nextImg, product.name + ' - ' + color.name);
     });
     variantBox.appendChild(btn);
   });
@@ -189,12 +237,31 @@ document.addEventListener('DOMContentLoaded', function () {
     const action = target.getAttribute('data-action');
     const productId = target.getAttribute('data-id');
 
-    if (action === 'detail') {
-      openProductModal(productId);
+    if (action === 'select-color') {
+      e.stopPropagation();
+      const card = target.closest('.product-card');
+      const chosenColor = target.getAttribute('data-color');
+      const chosenImage = target.getAttribute('data-image');
+      if (card) {
+        card.setAttribute('data-selected-color', chosenColor);
+        card.querySelectorAll('.color-dot').forEach(function (dot) {
+          dot.classList.remove('active');
+        });
+        target.classList.add('active');
+        const thumbImg = card.querySelector('.product-thumb img');
+        const product = getProductById(productId);
+        setImageWithFade(thumbImg, chosenImage, product ? product.name + ' - ' + chosenColor : chosenColor);
+      }
+    } else if (action === 'detail') {
+      const card = target.closest('.product-card');
+      const chosenColor = card ? card.getAttribute('data-selected-color') : null;
+      openProductModal(productId, chosenColor);
     } else if (action === 'quick-add') {
       const product = getProductById(productId);
-      if (product && addToCart(productId, product.colors[0].name, 1)) {
-        showToast(product.name + ' ditambahkan ke keranjang.', 'success');
+      const card = target.closest('.product-card');
+      const chosenColor = (card && card.getAttribute('data-selected-color')) || (product && product.colors[0].name);
+      if (product && addToCart(productId, chosenColor, 1)) {
+        showToast(product.name + ' (' + chosenColor + ') ditambahkan ke keranjang.', 'success');
       }
     } else if (action === 'wishlist') {
       e.stopPropagation();
