@@ -192,6 +192,185 @@ const BAG_PRODUCTS = [
     ],
     description:
       'Tote bag harian berbahan kanvas katun tebal dengan gagang kulit cokelat tua dan kantong depan cepat-akses. Ringan, modis, dan mudah dipadukan dengan gaya kasual.'
+  },
+  {
+    id: 'BAG-009',
+    name: 'Vespera Slate Navy Backpack',
+    category: 'Ransel',
+    price: 525000,
+    oldPrice: 595000,
+    rating: 4.9,
+    sold: 164,
+    stock: 16,
+    badge: 'Baru',
+    featured: true,
+    image: 'assets/images/tas-ransel-navy.jpg',
+    material: 'Ballistic Canvas & Kulit Vegan',
+    dimensions: '43 x 29 x 14 cm',
+    weight: '850 gram',
+    colors: [
+      { name: 'Slate Navy', hex: '#2A3A54' },
+      { name: 'Midnight Black', hex: '#1E2229' },
+      { name: 'Steel Grey', hex: '#5E6875' }
+    ],
+    description:
+      'Ransel komuter berwarna navy elegan dengan siluet ramping anti-percikan air. Dilengkapi kompartemen laptop 15 inci, saku depan cepat-akses, dan bantalan bahu breathable.'
+  },
+  {
+    id: 'BAG-010',
+    name: 'Celeste Burgundy Structured Tote',
+    category: 'Tote Bag',
+    price: 495000,
+    oldPrice: 575000,
+    rating: 4.9,
+    sold: 158,
+    stock: 13,
+    badge: 'Favorit',
+    featured: true,
+    image: 'assets/images/tas-tote-burgundy.jpg',
+    material: 'Pebbled Vegan Leather',
+    dimensions: '37 x 27 x 13 cm',
+    weight: '670 gram',
+    colors: [
+      { name: 'Deep Burgundy', hex: '#70222E' },
+      { name: 'Wine Berry', hex: '#551B27' },
+      { name: 'Warm Cocoa', hex: '#4F352B' }
+    ],
+    description:
+      'Tote bag berstruktur warna burgundy mewah yang memberi aksen tegas pada gaya kantor maupun acara semi-formal. Muat laptop 14 inci dengan saku resleting bagian dalam.'
+  },
+  {
+    id: 'BAG-011',
+    name: 'Arden Obsidian Classic Tote',
+    category: 'Tote Bag',
+    price: 475000,
+    oldPrice: null,
+    rating: 4.8,
+    sold: 204,
+    stock: 18,
+    badge: 'Terlaris',
+    featured: false,
+    image: 'assets/images/tas-tote-obsidian.jpg',
+    material: 'Matte Grain Vegan Leather',
+    dimensions: '38 x 28 x 14 cm',
+    weight: '690 gram',
+    colors: [
+      { name: 'Obsidian Black', hex: '#232325' },
+      { name: 'Charcoal', hex: '#3C3D42' }
+    ],
+    description:
+      'Tote bag hitam klasik bertekstur matte lembut dengan kapasitas lega untuk dokumen A4, tablet, dan perlengkapan harian. Mudah dipadukan dengan segala busana.'
+  },
+  {
+    id: 'BAG-012',
+    name: 'Elara Charcoal Vintage Messenger',
+    category: 'Selempang',
+    price: 460000,
+    oldPrice: 520000,
+    rating: 4.8,
+    sold: 147,
+    stock: 14,
+    badge: 'Unisex',
+    featured: true,
+    image: 'assets/images/tas-selempang-charcoal.jpg',
+    material: 'Distressed Matte Vegan Leather',
+    dimensions: '32 x 24 x 10 cm',
+    weight: '740 gram',
+    colors: [
+      { name: 'Matte Charcoal', hex: '#36383E' },
+      { name: 'Graphite', hex: '#4C5058' },
+      { name: 'Espresso', hex: '#3D2E27' }
+    ],
+    description:
+      'Tas selempang messenger bernuansa charcoal modern dengan dua kantong depan bergesper ganda dan tali webbing kokoh. Ideal untuk kuliah, fotografi, hingga perjalanan kota.'
+  },
+  {
+    id: 'BAG-013',
+    name: 'Atelier Cognac 15" Work Briefcase',
+    category: 'Tas Kerja',
+    price: 715000,
+    oldPrice: 795000,
+    rating: 4.9,
+    sold: 112,
+    stock: 9,
+    badge: 'Eksklusif',
+    featured: false,
+    image: 'assets/images/tas-kerja-cognac.jpg',
+    material: 'Full-Grain Pebbled Leather',
+    dimensions: '40 x 29 x 10 cm',
+    weight: '940 gram',
+    colors: [
+      { name: 'Cognac Saddle', hex: '#92522E' },
+      { name: 'Mahogany', hex: '#5C311E' }
+    ],
+    description:
+      'Tas kerja kulit cognac hangat dengan resleting logam presisi, pegangan empuk, dan tali bahu lepas-pasang. Menjaga laptop 15 inci dan berkas presentasi tetap rapi.'
+  },
+  {
+    id: 'BAG-014',
+    name: 'Verona Espresso Executive Satchel',
+    category: 'Tas Kerja',
+    price: 645000,
+    oldPrice: 720000,
+    rating: 4.8,
+    sold: 89,
+    stock: 11,
+    badge: 'Promo',
+    featured: false,
+    image: 'assets/images/tas-kerja-satchel.jpg',
+    material: 'Pull-Up Leather & Suede Lining',
+    dimensions: '36 x 26 x 11 cm',
+    weight: '820 gram',
+    colors: [
+      { name: 'Deep Espresso', hex: '#4A3024' },
+      { name: 'Dark Walnut', hex: '#3B261C' }
+    ],
+    description:
+      'Satchel kerja berkarakter eksekutif dengan penutup flap gesper klasik dan lapisan dalam suede lembut. Muat laptop 14 inci, charger, dan buku catatan kerja.'
+  },
+  {
+    id: 'BAG-015',
+    name: 'Aureole Rose Satin Evening Clutch',
+    category: 'Clutch',
+    price: 345000,
+    oldPrice: 395000,
+    rating: 4.9,
+    sold: 96,
+    stock: 12,
+    badge: 'Baru',
+    featured: true,
+    image: 'assets/images/tas-clutch-rose.jpg',
+    material: 'Duchess Satin & Rose-Gold Frame',
+    dimensions: '22 x 12 x 5 cm',
+    weight: '315 gram',
+    colors: [
+      { name: 'Dusty Rose', hex: '#C8838F' },
+      { name: 'Blush Pearl', hex: '#DFB4BC' }
+    ],
+    description:
+      'Clutch pesta berbahan duchess satin warna dusty rose dengan bingkai logam rose-gold dan rantai halus lepas-pasang. Memberi sentuhan feminin elegan di acara spesial.'
+  },
+  {
+    id: 'BAG-016',
+    name: 'Celestia Silver Mist Silk Clutch',
+    category: 'Clutch',
+    price: 355000,
+    oldPrice: null,
+    rating: 4.8,
+    sold: 68,
+    stock: 10,
+    badge: 'Eksklusif',
+    featured: false,
+    image: 'assets/images/tas-clutch-silver.jpg',
+    material: 'Silk Satin & Gunmetal Frame',
+    dimensions: '22 x 12 x 5 cm',
+    weight: '310 gram',
+    colors: [
+      { name: 'Silver Mist', hex: '#7A8694' },
+      { name: 'Slate Pearl', hex: '#596470' }
+    ],
+    description:
+      'Clutch satin bernuansa silver mist modern dengan pengunci geometris gunmetal yang berkilau lembut. Sempurna untuk gala dinner, wisuda, maupun pesta malam.'
   }
 ];
 
