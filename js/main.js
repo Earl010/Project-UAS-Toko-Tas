@@ -156,10 +156,28 @@ document.addEventListener('DOMContentLoaded', function () {
   // 1. Toggle menu navigasi mobile menggunakan jQuery
   const navToggle = document.getElementById('navToggle');
   if (navToggle) {
+    navToggle.setAttribute('aria-expanded', 'false');
     navToggle.addEventListener('click', function () {
-      $('#navMenu').slideToggle(200, function () {
-        $(this).toggleClass('open');
+      const $navMenu = $('#navMenu');
+      const willOpen = !$navMenu.is(':visible');
+      $navMenu.stop(true, true).slideToggle(200, function () {
+        $navMenu.toggleClass('open', willOpen);
       });
+      navToggle.setAttribute('aria-expanded', String(willOpen));
+      navToggle.textContent = willOpen ? '✕' : '☰';
+    });
+
+    // Tutup menu mobile otomatis jika klik di luar header
+    document.addEventListener('click', function (e) {
+      if (window.innerWidth > 768) return;
+      const $navMenu = $('#navMenu');
+      if ($navMenu.is(':visible') && !e.target.closest('.site-header')) {
+        $navMenu.stop(true, true).slideUp(180, function () {
+          $navMenu.removeClass('open');
+        });
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.textContent = '☰';
+      }
     });
   }
 
