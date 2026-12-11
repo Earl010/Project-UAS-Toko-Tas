@@ -1053,6 +1053,8 @@ ul {
   border-radius: var(--radius-md);
   padding: 24px;
   box-shadow: var(--shadow-sm);
+  width: 100%;
+  min-width: 0;
 }
 
 .card-panel-title {
@@ -1091,10 +1093,15 @@ ul {
   border: 1px solid var(--color-border);
 }
 
+.cart-item-info {
+  min-width: 0;
+}
+
 .cart-item-info h3 {
   font-size: 1rem;
   color: var(--color-primary);
   margin-bottom: 4px;
+  overflow-wrap: break-word;
 }
 
 .cart-item-meta {
@@ -1231,7 +1238,7 @@ ul {
 
 .form-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
 }
 
@@ -1240,6 +1247,8 @@ ul {
   flex-direction: column;
   gap: 6px;
   margin-bottom: 14px;
+  min-width: 0;
+  width: 100%;
 }
 
 .form-group.full {
@@ -1257,12 +1266,24 @@ ul {
 }
 
 .form-control {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   padding: 11px 14px;
   border: 1.5px solid var(--color-border);
   border-radius: var(--radius-sm);
   background: var(--color-bg);
   color: var(--color-text);
   transition: var(--transition);
+}
+
+textarea.form-control {
+  resize: vertical;
+}
+
+select.form-control {
+  text-overflow: ellipsis;
+  overflow: hidden;
 }
 
 .form-control:focus {
@@ -1289,8 +1310,10 @@ ul {
 
 .payment-options {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
+  width: 100%;
+  min-width: 0;
 }
 
 .payment-option {
@@ -1305,6 +1328,8 @@ ul {
   font-weight: 600;
   background: var(--color-bg);
   transition: var(--transition);
+  min-width: 0;
+  width: 100%;
 }
 
 .payment-option:has(input:checked) {
@@ -1779,7 +1804,7 @@ ul {
     grid-template-columns: repeat(2, 1fr);
   }
   .cart-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .stats-strip {
     grid-template-columns: repeat(2, 1fr);
@@ -1885,7 +1910,7 @@ ul {
 
   .form-grid,
   .payment-options {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -1971,8 +1996,17 @@ ul {
     width: 100%;
   }
 
+  .card-panel {
+    padding: 18px 14px;
+  }
+
   .cart-item {
-    grid-template-columns: 72px 1fr;
+    grid-template-columns: 72px minmax(0, 1fr);
+  }
+
+  .cart-item-img {
+    width: 72px;
+    height: 72px;
   }
 
   .cart-item-controls {
