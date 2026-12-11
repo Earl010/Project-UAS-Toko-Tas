@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VELORA Bags — Toko tas online modern dengan koleksi ransel, tote bag, tas selempang, tas kerja, dan clutch berkualitas tinggi.">
+  <title>VELORA Bags — Toko Tas Online Modern &amp; Elegan</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- HEADER & NAVIGASI SEMANTIK -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="VELORA Bags Beranda">
+        <span class="brand-mark">V</span>
+        <span>
+          VELORA
+          <span class="brand-sub">Bag Boutique</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link active">Beranda</a>
+        <a href="katalog.html" class="nav-link">Katalog Tas</a>
+        <a href="keranjang.html" class="nav-link">Keranjang</a>
+        <a href="pesanan.html" class="nav-link">Pesanan Saya</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="pesanan.html" class="icon-btn" title="Riwayat Pesanan">
+          <span>📦</span>
+          <span class="btn-label">Pesanan</span>
+          <span class="badge-count" id="navOrderCount">0</span>
+        </a>
+        <a href="keranjang.html" class="icon-btn" title="Keranjang Belanja">
+          <span>🛒</span>
+          <span class="btn-label">Keranjang</span>
+          <span class="badge-count" id="navCartCount">0</span>
+        </a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">✦ Koleksi Terbaru 2026 • Garansi Jahitan 1 Tahun</span>
+          <h1 class="hero-title">Temani Setiap Langkah dengan <em>Tas Berkarakter</em></h1>
+          <p class="hero-desc">
+            Temukan kurasi tas modern — mulai dari ransel laptop ergonomis, tote bag kulit vegan, hingga clutch formal yang dirancang untuk kenyamanan dan gaya harian Anda.
+          </p>
+          <div class="hero-cta">
+            <a href="katalog.html" class="btn btn-primary">Jelajahi Katalog →</a>
+            <a href="#unggulan" class="btn btn-outline">Lihat Produk Unggulan</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>8+ Model</strong>
+              <span>Kurasi Koleksi Pilihan</span>
+            </div>
+            <div class="stat-item">
+              <strong>4.9 / 5</strong>
+              <span>Rating Pelanggan</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Pengiriman Aman</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <div class="hero-image-card">
+            <img src="assets/images/hero-bags.jpg" alt="Koleksi tas kulit modern VELORA Bags">
+          </div>
+          <figcaption class="hero-float-card">
+            <div class="hero-float-icon">🏷️</div>
+            <div>
+              <strong>Promo Kode: VELORA10</strong>
+              <span>Diskon 10% min. belanja Rp300rb</span>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- KATEGORI PRODUK -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Kategori Pilihan</span>
+            <h2 class="section-title">Belanja Berdasarkan Kebutuhan</h2>
+          </div>
+          <a href="katalog.html" class="btn btn-soft btn-sm">Semua Kategori →</a>
+        </div>
+        <div class="category-grid" id="homeCategoryGrid">
+          <!-- Dirender dinamis oleh js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUK UNGGULAN -->
+    <section class="section section-alt" id="unggulan">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Paling Diminati</span>
+            <h2 class="section-title">Koleksi Tas Unggulan</h2>
+            <p class="section-subtitle">
+              Desain fungsional dengan material pilihan yang tahan lama untuk kuliah, kantor, dan akhir pekan.
+            </p>
+          </div>
+          <a href="katalog.html" class="btn btn-primary btn-sm">Lihat Semua Tas</a>
+        </div>
+
+        <div class="product-grid" id="featuredProducts">
+          <!-- Dirender dinamis oleh js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- KEUNGGULAN TOKO -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-eyebrow">Mengapa VELORA?</span>
+          <h2 class="section-title">Standar Kualitas di Setiap Detail</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-box">
+            <div class="feature-icon">🧵</div>
+            <h3>Material Terkurasi</h3>
+            <p>Menggunakan kulit vegan premium dan kanvas anti-air yang kuat namun tetap ringan dibawa.</p>
+          </article>
+          <article class="feature-box">
+            <div class="feature-icon">🚚</div>
+            <h3>Pengiriman Cepat</h3>
+            <p>Pilihan kurir Reguler, Kilat, hingga Instan dengan pengemasan dust bag &amp; boks pelindung.</p>
+          </article>
+          <article class="feature-box">
+            <div class="feature-icon">🛡️</div>
+            <h3>Garansi 12 Bulan</h3>
+            <p>Jaminan perbaikan gratis untuk resleting, jahitan, dan pengait logam hingga satu tahun.</p>
+          </article>
+          <article class="feature-box">
+            <div class="feature-icon">💳</div>
+            <h3>Checkout Praktis</h3>
+            <p>Kelola keranjang belanja, gunakan kode promo, dan pantau status pesanan secara langsung.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION (FITUR JQUERY) -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-eyebrow">Pertanyaan Umum</span>
+          <h2 class="section-title">Informasi Belanja &amp; Pengiriman</h2>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Bagaimana cara menggunakan kode promo saat pemesanan?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              Setelah memasukkan tas ke keranjang, buka halaman <strong>Keranjang</strong> dan masukkan kode promo seperti <strong>VELORA10</strong> (diskon 10%), <strong>TASBARU50</strong> (potongan Rp50.000), atau <strong>ONGKIRFREE</strong> (potongan ongkir Rp25.000) pada kolom Kode Promo.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Apakah tas kerja dan ransel muat untuk laptop 14–15 inci?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              Ya! Koleksi <strong>Aurelia Structured Tote</strong> muat laptop hingga 14 inci, sedangkan <strong>Kaelen Urban Laptop Backpack</strong> dan <strong>Sovereign Work Briefcase</strong> dilengkapi kompartemen empuk khusus laptop hingga 15,6 inci.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Bagaimana cara melacak status dan mencetak struk pesanan?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              Seluruh pesanan yang telah selesai di-checkout otomatis tersimpan di halaman <strong>Pesanan Saya</strong>. Anda dapat memantau status (Diproses, Dikirim, Selesai) serta menekan tombol <em>Lihat Struk</em> untuk mencetak invoice resmi.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER BANNER DENGAN VALIDASI FORM -->
+    <section class="section">
+      <div class="container">
+        <aside class="newsletter-box">
+          <div>
+            <h2>Dapatkan Info Koleksi &amp; Promo Eksklusif</h2>
+            <p>Daftar sekarang untuk menerima voucher diskon 10% pada pemesanan tas pertama Anda di VELORA Bags.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <input type="email" id="newsletterEmail" placeholder="Masukkan alamat email Anda..." aria-label="Alamat email">
+            <button type="submit" class="btn btn-accent">Berlangganan</button>
+            <p class="newsletter-msg" id="newsletterMsg" aria-live="polite"></p>
+          </form>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL DETAIL PRODUK -->
+  <div class="modal-overlay" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Tutup modal">✕</button>
+      <div class="modal-product-grid">
+        <div class="modal-product-img">
+          <img id="modalImg" src="" alt="Detail produk tas">
+        </div>
+        <div class="modal-product-info">
+          <span class="product-category" id="modalCategory">Kategori</span>
+          <h2 class="section-title" id="modalTitle" style="font-size:1.65rem;">Nama Tas</h2>
+          <div style="font-size:0.86rem;color:var(--color-text-muted);" id="modalRating"></div>
+
+          <div class="product-price-row" style="margin:0;">
+            <span class="price-current" id="modalPrice" style="font-size:1.35rem;">Rp0</span>
+            <span class="price-old" id="modalOldPrice"></span>
+          </div>
+
+          <p style="font-size:0.9rem;color:var(--color-text-muted);" id="modalDesc"></p>
+
+          <div class="spec-list">
+            <div><span>Material</span><strong id="modalMaterial">-</strong></div>
+            <div><span>Dimensi</span><strong id="modalDimensions">-</strong></div>
+            <div><span>Berat</span><strong id="modalWeight">-</strong></div>
+            <div><span>Ketersediaan</span><strong id="modalStock">-</strong></div>
+          </div>
+
+          <div>
+            <label style="display:block;font-size:0.84rem;font-weight:600;margin-bottom:8px;">Pilih Varian Warna:</label>
+            <div class="variant-pills" id="modalVariants"></div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:12px;margin-top:6px;">
+            <div class="qty-control">
+              <button type="button" class="qty-btn" id="modalQtyMinus" aria-label="Kurangi">−</button>
+              <span class="qty-value" id="modalQtyVal">1</span>
+              <button type="button" class="qty-btn" id="modalQtyPlus" aria-label="Tambah">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-block" id="modalAddCartBtn">Tambah ke Keranjang</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOMBOL KEMBALI KE ATAS (JQUERY) -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+  <!-- FOOTER SEMANTIK -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">VELORA BAGS</div>
+          <p style="font-size:0.88rem;color:#C4B8AC;">
+            Aplikasi toko tas online modern untuk menampilkan katalog tas, kategori dan harga produk, keranjang belanja, serta manajemen pemesanan.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="katalog.html">Katalog Tas</a></li>
+            <li><a href="keranjang.html">Keranjang &amp; Checkout</a></li>
+            <li><a href="pesanan.html">Riwayat Pesanan</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kategori</h4>
+          <ul>
+            <li><a href="katalog.html?kategori=Ransel">Tas Ransel</a></li>
+            <li><a href="katalog.html?kategori=Tote%20Bag">Tote Bag</a></li>
+            <li><a href="katalog.html?kategori=Selempang">Tas Selempang</a></li>
+            <li><a href="katalog.html?kategori=Tas%20Kerja">Tas Kerja &amp; Laptop</a></li>
+            <li><a href="katalog.html?kategori=Clutch">Clutch &amp; Pesta</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak Butik</h4>
+          <ul>
+            <li>Jl. Raya Serang-Jakarta, Serang, Banten</li>
+            <li>Email: halo@velorabags.id</li>
+            <li>WhatsApp: 0821-2422-5399</li>
+            <li>Jam Layanan: 09.00 – 20.00 WIB</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 VELORA Bags — Proyek UAS Pemrograman Web 1 (Absen 17: Toko Tas).</span>
+        <span>HTML5 • CSS3 Responsif • JavaScript • jQuery • LocalStorage</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery CDN & Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
