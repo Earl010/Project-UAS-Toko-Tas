@@ -2014,6 +2014,56 @@ ul {
   }
 }
 
+@media (max-width: 360px) {
+  .container {
+    padding: 0 10px;
+  }
+
+  .nav-wrapper {
+    gap: 6px;
+  }
+
+  .brand-logo {
+    font-size: 1.05rem;
+    gap: 6px;
+  }
+
+  .brand-logo .brand-mark {
+    width: 28px;
+    height: 28px;
+    font-size: 0.95rem;
+  }
+
+  .brand-logo span.brand-sub {
+    font-size: 0.54rem;
+    letter-spacing: 0.08em;
+  }
+
+  .nav-actions {
+    gap: 4px;
+  }
+
+  .icon-btn {
+    height: 34px;
+    padding: 0 6px;
+    gap: 3px;
+    font-size: 0.8rem;
+  }
+
+  .badge-count {
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    font-size: 0.65rem;
+  }
+
+  .nav-toggle {
+    width: 34px;
+    height: 34px;
+    font-size: 1.1rem;
+  }
+}
+
 /* Mode Cetak Struk */
 @media print {
   body * {
